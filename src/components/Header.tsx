@@ -53,7 +53,7 @@ export default function Header() {
           <a href={site.orderUrl} className={`btn ${styles.order}`}>
             Order Online
           </a>
-          <a href={site.orderUrl} className={`btn ${styles.order}`}>
+          <a href={site.giftCardUrl} className={`btn ${styles.order}`}>
             Buy Gift Card
           </a>
         </nav>
