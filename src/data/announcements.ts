@@ -56,7 +56,7 @@ export const announcements: Announcement[] = [
     variant: "notice",
     icon: "info",
     title: "Holiday Hours:",
-    text: "We will be closed on Christmas Eve and Christmas Day (Nov 25-26).",
+    text: "We will be closed on Christmas Eve and Christmas Day (Dec 25-26).",
     // link: { label: "See our updated hours.", href: "/#visit", style: "inline" },
     startsAt: "2026-12-17T00:00:00-08:00",
     endsAt: "2026-12-27T00:00:00-08:00",
