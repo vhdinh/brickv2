@@ -224,7 +224,7 @@ export const foodMenu: Section[] = [
     title: "Desserts",
     items: [
       {
-        name: "Cheesecake cloud",
+        name: "Cheesecake Cloud",
         description: "Classic cheesecake on a graham cracker crust, passion fruit curd, chocolate cookie crumbles, and fresh fruit",
         price: "$15",
         image: "/images/CheesecakeCloud.jpeg",
@@ -236,7 +236,7 @@ export const foodMenu: Section[] = [
         image: "/images/Tiramisu.jpg",
       },
       {
-        name: "Coconut affogato",
+        name: "Coconut Affogato",
         description: "Coconut ice cream with real shredded coconut, condensed milk, Vietnamese espresso",
         price: "$15",
         image: "/images/CoconutAffogato.jpg"
